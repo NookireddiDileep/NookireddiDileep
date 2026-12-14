@@ -14,6 +14,14 @@ I'm taking that production discipline to **OpenShift and Kubernetes**, and every
 
 ---
 
+## The roadmap behind every repo
+
+<img src="assets/linux-internals-to-ai-infra.png" alt="Platform engineer's skill stack: 1 Linux kernel, 2 Containers, 3 Kubernetes, 4 OpenShift, 5 Platform engineering, 6 AI infrastructure, built bottom-up" width="560">
+
+Every repo below covers part of this stack: **kubernetes-labs** → layers 1–3 · **openshift-lab-records** → layers 4–5 · **project-arohan-ai** → layer 6 · **infra-automation-lab** → automation across all six.
+
+---
+
 ## 🔧 Featured work
 
 | Repo | What you'll find |
